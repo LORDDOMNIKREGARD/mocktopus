@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import React, { useCallback, useRef, useState } from "react";
+import GridBackground from "./GridBackground";
 
 // ─────────────────────────────────────────────
 // Type Definitions
@@ -128,7 +129,7 @@ const PILLARS: Pillar[] = [
 ];
 
 const A_LA_CARTE: PricingItem[] = [
-  { label: "1 Mock Interview", price: "₹19", sub: "15 to 20 minutes. 1 to 2 panellists. Recorded." },
+  { label: "1 Mock Interview", price: "₹99", sub: "15 to 20 minutes. 1 to 2 panellists. Recorded." },
   { label: "1 HR Session", price: "₹99", sub: "60 to 90 mins. 1 to 2 panellists. CV deep-dive." },
   { label: "1 Extempore", price: "₹119", sub: "30 mins. Unlimited topics. Instant feedback." },
 ];
@@ -1197,6 +1198,9 @@ function BookingCTASection(): React.ReactElement {
 export default function HomePage(): React.ReactElement {
   return (
     <div className="relative min-h-screen w-full bg-[#050507] text-zinc-100 overflow-hidden isolate">
+  
+    {/* --- THEME LAYER 0: INTERACTIVE GRID BACKGROUND --- */}
+    <GridBackground />
   
     {/* --- THEME LAYER 1: LUXURY GRID SYSTEMS --- */}
     <div 
